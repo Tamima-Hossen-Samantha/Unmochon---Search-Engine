@@ -261,7 +261,7 @@ python scripts\setup.py --pack
 
 It writes `unmochon_data_1.zip` into the project folder: the folder `data` and the search index, without the PDFs. With `--pack --pdfs` the PDFs are in it too.
 
-## Licences of other work
+<!-- ## Licences of other work
 
 PDF.js (Apache 2.0); fonts Noto Sans Bengali and Tiro Bangla (SIL OFL); everyday words from wordfreq (CC BY-SA 4.0); map from Natural Earth (public domain). The
-models keep the licences of their makers; NLLB-200 is for non-commercial use only. The documents belong to the Government of Bangladesh.
+models keep the licences of their makers; NLLB-200 is for non-commercial use only. The documents belong to the Government of Bangladesh. -->
