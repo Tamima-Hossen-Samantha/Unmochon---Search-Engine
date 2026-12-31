@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>উন্মোচন</title>
+<meta name="description" content="বাংলাদেশের সরকারি নীতিমালায় প্রশ্নের উত্তর খুঁজুন, মূল পিডিএফে চিহ্নিত লাইনসহ। Search Bangladesh government policies and see the answer marked in the original PDF.">
+<meta name="ui-csrf" content="__UI_CSRF__">
+<link rel="icon" type="image/png" href="/logo/FEVICON.png">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/landing.css">
+<script src="/static/app.js" defer></script>
+<script src="/static/landing.js" defer></script>
+</head>
+<body class="landing">
+<header class="ld-top">
+  <a href="/" class="ld-brand"><img class="is-bn at-night" src="/static/landing/word_bn.png" alt="উন্মোচন"><img class="is-en at-night" src="/static/landing/word_en.png" alt="Unmochon"><img class="is-bn at-day" src="/logo/unmochon_word_bn.png" alt="উন্মোচন"><img class="is-en at-day" src="/logo/unmochon_word_en.png" alt="Unmochon"></a>
+  <nav>
+    <a href="#documents" data-bn="নথিপত্র" data-en="Documents">নথিপত্র</a>
+    <a href="#page" data-bn="মূল নথিতে উত্তর" data-en="In the document">মূল নথিতে উত্তর</a>
+    <a href="#changed" data-bn="কী বদলেছে" data-en="What changed">কী বদলেছে</a>
+    <a href="#install" data-bn="অ্যাপ" data-en="The app">অ্যাপ</a>
+    <i class="ld-line"></i>
+  </nav>
+  <a class="ld-button ld-home" href="/search" data-bn="উন্মোচন সার্চ" data-en="Unmochon Search">উন্মোচন সার্চ</a>
+  <p class="lang-toggle"><a href="#" id="lang-toggle-link">English</a></p>
+</header>
+<main>
+  <section class="ld-hero">
+    <div class="ld-lamp"><i class="ld-beam"></i><img class="ld-emblem" src="/static/landing/emblem.svg" width="1533" height="1464" alt=""></div>
+    <div class="ld-ask">
+      <h1 data-bn="সরকারি নীতিমালা সহজে জানুন" data-en="Understand government policies easily">সরকারি নীতিমালা সহজে জানুন</h1>
+      <p data-bn="বাংলায় বা ইংরেজিতে প্রশ্ন করুন। উন্মোচন মূল সরকারি নথি খুলে উত্তরের লাইনটি চিহ্নিত করে দেখায়।" data-en="Ask in Bangla or English. Unmochon opens the original government document and marks the line with the answer.">বাংলায় বা ইংরেজিতে প্রশ্ন করুন। উন্মোচন মূল সরকারি নথি খুলে উত্তরের লাইনটি চিহ্নিত করে দেখায়।</p>
+      <form id="search-form" action="/results" method="get">
+        <input type="text" name="q" id="question-input" placeholder="আপনার প্রশ্ন লিখুন..." autocomplete="off" maxlength="2000" data-bn-placeholder="আপনার প্রশ্ন লিখুন..." data-en-placeholder="Ask your question..." aria-label="আপনার প্রশ্ন" required>
+        <button type="submit" aria-label="খুঁজুন"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5" stroke="currentColor" stroke-width="2"/><line x1="13.5" y1="13.5" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </form>
+    </div>
+  </section>
+
+  <section id="login-panel" class="access-panel" hidden>
+    <h2 data-bn="প্রবেশ করুন" data-en="Sign in">প্রবেশ করুন</h2>
+    <p data-bn="অ্যাক্সেস কী দিয়ে একবার প্রবেশ করুন।" data-en="Sign in once with your access key.">অ্যাক্সেস কী দিয়ে একবার প্রবেশ করুন।</p>
+    <form id="login-form">
+      <label class="sr-only" for="access-key">Access key</label>
+      <input id="access-key" type="password" placeholder="Access key" autocomplete="off" required maxlength="512">
+      <button type="submit" data-bn="প্রবেশ করুন" data-en="Sign in">প্রবেশ করুন</button>
+    </form>
+    <p id="login-error" role="alert"></p>
+  </section>
+
+  <section class="ld-documents" id="documents">
+    <div><h2 data-bn="১৪,৯০৬টি ধারা" data-en="14,906 clauses">১৪,৯০৬টি ধারা</h2><p data-bn="সমাজকল্যাণ, কৃষি ও দুর্যোগ ব্যবস্থাপনা মন্ত্রণালয়ের ৫২৩টি নথি আমরা ধারা ধরে ভাগ করেছি। এখানে প্রতিটি বিন্দু একটি ধারা।" data-en="We divided 523 documents of the social welfare, agriculture and disaster management ministries into their clauses. Every dot here is one clause.">সমাজকল্যাণ, কৃষি ও দুর্যোগ ব্যবস্থাপনা মন্ত্রণালয়ের ৫২৩টি নথি আমরা ধারা ধরে ভাগ করেছি। এখানে প্রতিটি বিন্দু একটি ধারা।</p></div>
+    <canvas id="clauses" role="img" aria-label="বাংলাদেশের মানচিত্র"></canvas>
+  </section>
+
+  <section class="ld-page" id="page">
+    <div class="ld-wide">
+      <div class="ld-questions">
+        <h2 data-bn="উত্তর দেখুন মূল নথিতে" data-en="See the answer in the original document">উত্তর দেখুন মূল নথিতে</h2>
+        <p data-bn="একটি প্রশ্ন বেছে নিন, অথবা আতশকাচটি নিজে নথির ওপর সরান।" data-en="Choose a question, or move the magnifying glass over the page yourself.">একটি প্রশ্ন বেছে নিন, অথবা আতশকাচটি নিজে নথির ওপর সরান।</p>
+        <div role="group"><button type="button" data-line="0" aria-pressed="false" data-bn="পাইলট পর্যায়ে একটি পরিবার মাসে কত টাকা পায়?" data-en="How much does a family get each month in the pilot?">পাইলট পর্যায়ে একটি পরিবার মাসে কত টাকা পায়?</button><button type="button" data-line="1" aria-pressed="true" data-bn="টাকা কোথায় জমা হয়?" data-en="Where is the money deposited?">টাকা কোথায় জমা হয়?</button><button type="button" data-line="2" aria-pressed="false" data-bn="টাকা কীভাবে তোলা যায়?" data-en="How can the money be withdrawn?">টাকা কীভাবে তোলা যায়?</button></div>
+        <p class="ld-small" data-bn="ফ্যামিলি কার্ড পাইলটিং বাস্তবায়ন গাইডলাইন, ২০২৬, পৃষ্ঠা ৬। উদাহরণটি আগে থেকে সাজানো; অ্যাপে একইভাবে লাইনটি চিহ্নিত হয়, সঙ্গে থাকে সহজ ব্যাখ্যা, ইংরেজি অনুবাদ ও পড়ে শোনানোর ব্যবস্থা।" data-en="Family Card piloting guideline, 2026, page 6. This example is prepared in advance. The app marks the line in the same way and adds a plain explanation, an English translation and a voice that reads it aloud.">ফ্যামিলি কার্ড পাইলটিং বাস্তবায়ন গাইডলাইন, ২০২৬, পৃষ্ঠা ৬। উদাহরণটি আগে থেকে সাজানো; অ্যাপে একইভাবে লাইনটি চিহ্নিত হয়, সঙ্গে থাকে সহজ ব্যাখ্যা, ইংরেজি অনুবাদ ও পড়ে শোনানোর ব্যবস্থা।</p>
+      </div>
+      <div class="ld-paper">
+        <img src="/static/landing/page.webp" width="1500" height="1759" alt="ফ্যামিলি কার্ড গাইডলাইনের ৬ নম্বর পৃষ্ঠা">
+        <div class="ld-marks"></div>
+        <div class="ld-lens" aria-hidden="true"><div class="ld-glass"><div><img src="/static/landing/page.webp" alt=""><div class="ld-marks"></div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ld-changed" id="changed">
+    <div class="ld-wide">
+      <div class="ld-changed-text">
+        <h2 data-bn="নীতিমালায় কী বদলেছে" data-en="What has changed in the policies">নীতিমালায় কী বদলেছে</h2>
+        <p data-bn="একই নীতিমালার পুরোনো ও নতুন সংস্করণ মিলিয়ে দেখা হয়, তাই বাতিল হয়ে যাওয়া অঙ্ক দেখে ভুল করার ভয় কমে।" data-en="Old and new editions of the same policy are compared, so you are less likely to rely on a figure that no longer applies.">একই নীতিমালার পুরোনো ও নতুন সংস্করণ মিলিয়ে দেখা হয়, তাই বাতিল হয়ে যাওয়া অঙ্ক দেখে ভুল করার ভয় কমে।</p>
+        <a class="ld-button" href="/changes" data-bn="সব পরিবর্তন দেখুন" data-en="See all changes">সব পরিবর্তন দেখুন</a>
+      </div>
+      <div class="ld-compare">
+        <div class="ld-sheet ld-new">
+          <p class="ld-when" data-bn="নতুন: ২০২৫ সালের ওয়েবসাইট" data-en="New: website, 2025">নতুন: ২০২৫ সালের ওয়েবসাইট</p><h3 data-bn="বয়স্ক ভাতা" data-en="Old-age allowance">বয়স্ক ভাতা</h3>
+          <dl><div><dt data-bn="মাসিক ভাতা" data-en="Monthly allowance">মাসিক ভাতা</dt><dd data-bn="৬৫০ টাকা" data-en="650 taka">৬৫০ টাকা</dd></div><div><dt data-bn="বার্ষিক আয়ের সীমা" data-en="Yearly income limit">বার্ষিক আয়ের সীমা</dt><dd data-bn="৪৫,০০০ টাকা" data-en="45,000 taka">৪৫,০০০ টাকা</dd></div><div><dt data-bn="ভাতাভোগী" data-en="People covered">ভাতাভোগী</dt><dd data-bn="৬১ লাখ" data-en="6.1 million">৬১ লাখ</dd></div></dl>
+        </div>
+        <div class="ld-sheet ld-old">
+          <p class="ld-when" data-bn="পুরোনো: ২০১৩ সালের নীতিমালা" data-en="Old: policy of 2013">পুরোনো: ২০১৩ সালের নীতিমালা</p><h3 data-bn="বয়স্ক ভাতা" data-en="Old-age allowance">বয়স্ক ভাতা</h3>
+          <dl><div><dt data-bn="মাসিক ভাতা" data-en="Monthly allowance">মাসিক ভাতা</dt><dd data-bn="৩০০ টাকা" data-en="300 taka">৩০০ টাকা</dd></div><div><dt data-bn="বার্ষিক আয়ের সীমা" data-en="Yearly income limit">বার্ষিক আয়ের সীমা</dt><dd data-bn="১০,০০০ টাকা" data-en="10,000 taka">১০,০০০ টাকা</dd></div><div><dt data-bn="ভাতাভোগী" data-en="People covered">ভাতাভোগী</dt><dd data-bn="২৭.২২ লাখ" data-en="2.722 million">২৭.২২ লাখ</dd></div></dl>
+        </div>
+        <input type="range" id="uncover" min="0" max="100" value="50" aria-label="২০১৩ / ২০২৫">
+      </div>
+    </div>
+  </section>
+
+  <section class="ld-app" id="install">
+    <div class="ld-wide">
+      <div class="ld-devices" aria-hidden="true">
+        <img class="ld-laptop" src="/static/landing/screen_laptop.webp" width="1280" height="800" alt="" loading="lazy">
+        <img class="ld-phone" src="/static/landing/screen_phone.webp" width="600" height="1240" alt="" loading="lazy">
+      </div>
+      <div>
+        <h2 data-bn="মোবাইল ও ডেস্কটপ অ্যাপ" data-en="Mobile and desktop app">মোবাইল ও ডেস্কটপ অ্যাপ</h2>
+        <button type="button" id="install-app" class="ld-button" hidden data-bn="অ্যাপ ইনস্টল করুন" data-en="Install the app">অ্যাপ ইনস্টল করুন</button>
+        <dl><div><dt data-bn="ল্যাপটপ ও ক্রোমবুক" data-en="Laptop and Chromebook">ল্যাপটপ ও ক্রোমবুক</dt><dd data-bn="Chrome বা Edge-এর ঠিকানার বারে ইনস্টল চিহ্নে চাপুন।" data-en="Press the install sign in the address bar of Chrome or Edge.">Chrome বা Edge-এর ঠিকানার বারে ইনস্টল চিহ্নে চাপুন।</dd></div><div><dt data-bn="অ্যান্ড্রয়েড" data-en="Android">অ্যান্ড্রয়েড</dt><dd data-bn="Chrome-এর মেনু থেকে Install app বেছে নিন।" data-en="Choose Install app in the menu of Chrome.">Chrome-এর মেনু থেকে Install app বেছে নিন।</dd></div><div><dt data-bn="আইফোন" data-en="iPhone">আইফোন</dt><dd data-bn="Safari-তে Share, তারপর Add to Home Screen।" data-en="In Safari press Share, then Add to Home Screen.">Safari-তে Share, তারপর Add to Home Screen।</dd></div></dl>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="ld-foot">
+  <div class="ld-wide">
+    <img src="/static/landing/emblem.svg" width="1533" height="1464" alt="">
+    <p data-bn="উন্মোচন সরকারি ওয়েবসাইট নয়। ব্যাখ্যা ও অনুবাদ কম্পিউটারে তৈরি, তাই ভুল থাকতে পারে। সিদ্ধান্ত নেওয়ার আগে মূল নথির চিহ্নিত লেখাটি পড়ুন।" data-en="Unmochon is not a government website. Explanations and translations are made by a computer and can be wrong. Read the marked text of the document before you decide anything.">উন্মোচন সরকারি ওয়েবসাইট নয়। ব্যাখ্যা ও অনুবাদ কম্পিউটারে তৈরি, তাই ভুল থাকতে পারে। সিদ্ধান্ত নেওয়ার আগে মূল নথির চিহ্নিত লেখাটি পড়ুন।</p>
+    <p data-bn="© ২০২৬ টিম উন্মোচন। সর্বস্বত্ব সংরক্ষিত।" data-en="© 2026 Team Unmochon. All rights reserved.">© ২০২৬ টিম উন্মোচন। সর্বস্বত্ব সংরক্ষিত।</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,287 @@
+{
+ "schema_version": "1.0",
+ "policy_domains": [
+  "dss.gov.bd",
+  "msw.gov.bd",
+  "moa.gov.bd",
+  "modmr.gov.bd",
+  "ddm.gov.bd"
+ ],
+ "services": [
+  {
+   "id": "nid",
+   "aliases": [
+    "nid",
+    "national identity",
+    "voter",
+    "এনআইডি",
+    "জাতীয় পরিচয়",
+    "জাতীয় পরিচয়",
+    "ভোটার",
+    "id card",
+    "আইডি কার্ড",
+    "পরিচয়পত্র"
+   ],
+   "domains": [
+    "nidw.gov.bd",
+    "ecs.gov.bd"
+   ],
+   "seeds": [
+    "https://www.nidw.gov.bd/enroll_obtaining.php",
+    "https://www.nidw.gov.bd/"
+   ]
+  },
+  {
+   "id": "passport",
+   "aliases": [
+    "passport",
+    "e-passport",
+    "পাসপোর্ট"
+   ],
+   "domains": [
+    "epassport.gov.bd",
+    "dip.gov.bd"
+   ],
+   "seeds": [
+    "https://www.epassport.gov.bd/instructions/passport-fees",
+    "https://www.epassport.gov.bd/instructions/instructions",
+    "https://www.epassport.gov.bd/landing/notices/33",
+    "https://epassport.gov.bd/landing/faqs/270",
+    "https://dip.gov.bd/site/page/6430d38b-e197-43ee-ad37-e5dc749cb626",
+    "https://dip.gov.bd/"
+   ]
+  },
+  {
+   "id": "birth_registration",
+   "aliases": [
+    "birth registration",
+    "জন্ম নিবন্ধন",
+    "জন্মনিবন্ধন",
+    "birth certificate",
+    "death registration",
+    "death certificate",
+    "জন্ম সনদ",
+    "মৃত্যু নিবন্ধন",
+    "মৃত্যু সনদ",
+    "jonmo nibondhon"
+   ],
+   "domains": [
+    "bdris.gov.bd",
+    "orgbdr.gov.bd"
+   ],
+   "seeds": [
+    "https://orgbdr.gov.bd/",
+    "https://bdris.gov.bd/"
+   ]
+  },
+  {
+   "id": "driving_license",
+   "aliases": [
+    "driving licence",
+    "driving license",
+    "ড্রাইভিং লাইসেন্স"
+   ],
+   "domains": [
+    "brta.gov.bd",
+    "bsp.brta.gov.bd"
+   ],
+   "seeds": [
+    "https://brta.gov.bd/"
+   ]
+  },
+  {
+   "id": "land",
+   "aliases": [
+    "khatian",
+    "mutation",
+    "namjari",
+    "khajna",
+    "খতিয়ান",
+    "খতিয়ান",
+    "নামজারি",
+    "খাজনা",
+    "ভূমি উন্নয়ন কর",
+    "দাগ নম্বর",
+    "জমির মালিকানা",
+    "land record",
+    "land ministry",
+    "land tax",
+    "porcha",
+    "ভূমি মন্ত্রণালয়",
+    "ভূমি অফিস",
+    "ভূমি সেবা",
+    "পর্চা",
+    "মিউটেশন",
+    "মৌজা ম্যাপ",
+    "jomir malikana"
+   ],
+   "domains": [
+    "land.gov.bd",
+    "minland.gov.bd",
+    "eporcha.gov.bd",
+    "ldtax.gov.bd",
+    "mutation.land.gov.bd"
+   ],
+   "seeds": [
+    "https://land.gov.bd/vumisheba-fee?lang=bn",
+    "https://mutation.land.gov.bd/query",
+    "https://mutation.land.gov.bd/",
+    "https://dlrms.land.gov.bd/faq",
+    "https://bhumipedia.land.gov.bd/ebook/view/283",
+    "https://ldtax.gov.bd/poripotro",
+    "https://land.gov.bd/",
+    "https://minland.gov.bd/"
+   ]
+  },
+  {
+   "id": "police",
+   "aliases": [
+    "police clearance",
+    "police verification",
+    "online gd",
+    "general diary",
+    "পুলিশ ক্লিয়ারেন্স",
+    "পুলিশ ভেরিফিকেশন",
+    "জিডি",
+    "থানায়"
+   ],
+   "domains": [
+    "police.gov.bd",
+    "pcc.police.gov.bd",
+    "gd.police.gov.bd",
+    "mha.gov.bd",
+    "police.portal.gov.bd"
+   ],
+   "seeds": [
+    "https://gd.police.gov.bd/",
+    "https://pcc.police.gov.bd/ords/r/pcc/pcc/home",
+    "https://police.portal.gov.bd/pages/static-pages/6922dbdf933eb65569e0d204",
+    "https://www.police.gov.bd/",
+    "https://pcc.police.gov.bd/"
+   ]
+  },
+  {
+   "id": "trade_license",
+   "aliases": [
+    "trade license",
+    "trade licence",
+    "ট্রেড লাইসেন্স"
+   ],
+   "domains": [
+    "dncc.gov.bd",
+    "dscc.gov.bd",
+    "lgd.gov.bd"
+   ],
+   "seeds": [
+    "https://www.dncc.gov.bd/",
+    "https://www.dscc.gov.bd/"
+   ]
+  },
+  {
+   "id": "tin",
+   "aliases": [
+    "e-tin",
+    "etin",
+    "tin certificate",
+    "tin registration",
+    "income tax",
+    "টিআইএন",
+    "ই-টিআইএন",
+    "আয়কর",
+    "আয়কর"
+   ],
+   "domains": [
+    "nbr.gov.bd",
+    "incometax.gov.bd",
+    "secure.incometax.gov.bd"
+   ],
+   "seeds": [
+    "https://nbr.gov.bd/",
+    "https://secure.incometax.gov.bd/TINHome"
+   ]
+  },
+  {
+   "id": "fire_service",
+   "aliases": [
+    "fire service",
+    "fire license",
+    "fire licence",
+    "ফায়ার সার্ভিস",
+    "ফায়ার লাইসেন্স"
+   ],
+   "domains": [
+    "fireservice.gov.bd"
+   ],
+   "seeds": [
+    "https://fireservice.gov.bd/"
+   ]
+  },
+  {
+   "id": "home_ministry",
+   "aliases": [
+    "home ministry",
+    "ministry of home",
+    "dual citizenship",
+    "arms license",
+    "arms licence",
+    "স্বরাষ্ট্র মন্ত্রণালয়",
+    "জননিরাপত্তা বিভাগ",
+    "সুরক্ষা সেবা বিভাগ",
+    "নাগরিকত্ব",
+    "অস্ত্রের লাইসেন্স",
+    "আগ্নেয়াস্ত্র"
+   ],
+   "domains": [
+    "moha.gov.bd",
+    "mha.gov.bd",
+    "mhapsd.gov.bd",
+    "ssd.gov.bd"
+   ],
+   "seeds": [
+    "https://moha.gov.bd/pages/static-pages/citizen-charter-b8172c-694032a835ce18e1c056013c",
+    "https://mhapsd.gov.bd/pages/office-citizen-charters",
+    "https://ssd.gov.bd/site/page/223c637d-0329-4da4-8f17-3668fb994655",
+    "https://moha.gov.bd/"
+   ]
+  }
+ ],
+ "policy_terms": [
+  "ফ্যামিলি কার্ড",
+  "উপবৃত্তি",
+  "ভাতা",
+  "দগ্ধ",
+  "হিজড়া",
+  "থ্যালাসেমিয়া",
+  "ক্যান্সার",
+  "কক্লিয়ার",
+  "ক্ষুদ্রঋণ",
+  "ভিজিডি",
+  "ভিজিএফ",
+  "এতিমখানা",
+  "নলকূপ",
+  "সেচ",
+  "কীটনাশক",
+  "বালাইনাশক",
+  "ভর্তুকি",
+  "প্রণোদনা",
+  "চাষি",
+  "ফসল",
+  "এআইপি",
+  "কাবিখা",
+  "কাবিটা",
+  "টিআর কর্মসূচি",
+  "টিআর প্রকল্প",
+  "ঘূর্ণিঝড়",
+  "বন্যা",
+  "ভূমিধস",
+  "আশ্রয়কেন্দ্র",
+  "স্বেচ্ছাসেবক",
+  "মৃতদেহ",
+  "family card",
+  "stipend",
+  "irrigation",
+  "pesticide",
+  "cyclone",
+  "flood"
+ ]
+}

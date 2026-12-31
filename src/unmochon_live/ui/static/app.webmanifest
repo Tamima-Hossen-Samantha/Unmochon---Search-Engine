@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "উন্মোচন · Unmochon",
+  "short_name": "Unmochon",
+  "description": "Search Bangladesh government policies and see the answer marked in the original PDF.",
+  "lang": "bn",
+  "start_url": "/search",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a4d2e",
+  "icons": [
+    {"src": "/logo/app_192.png?green", "sizes": "192x192", "type": "image/png"},
+    {"src": "/logo/app_512.png?green", "sizes": "512x512", "type": "image/png"},
+    {"src": "/logo/app_mask.png?green", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [{"name": "নীতিমালায় কী বদলেছে · What changed", "url": "/changes"}]
+}

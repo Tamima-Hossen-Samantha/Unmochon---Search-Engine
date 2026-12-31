@@ -1,0 +1,76 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.conda/
+.venv/
+venv/
+.env
+*.log
+*.zip
+model_cache/
+cache/
+.cache/
+huggingface_hub/
+models/
+*.pt
+*.bin
+*.onnx
+*.safetensors
+data/raw_pdfs/
+data/stage6_workspace/
+data/candidates/
+data/processed_jsonl/
+*backup*/
+chromedb*/
+*.sqlite3
+*.pkl
+/2.0
+/3.0
+/3.0)
+/2023.5.0
+/20.9
+/26.3
+/3.7.4.3
+/4.42.1
+/5.1
+/python
+/run.txt
+Thumbs.db
+.DS_Store
+data/research_runs/
+reference_pipelines/
+
+# generated / large
+docs/project_dump.md
+data/tts_cache/
+docs/project_dump.md
+data/tts_cache/
+/*.txt
+!/requirements.txt
+data/pt_nli/*.key.jsonl
+data/pdf_cache/
+*.wav
+results/form_test*
+*Responses*.xlsx
+.env*
+!.env.example
+.database.lock
+results/*/emb_cache/
+
+data/service_pages/
+
+# made by colab/pack.py
+unmochon_colab.zip
+
+# from unmochon_data_*.zip (setup.bat)
+layout_analysis/data/
+
+# made by scripts/public_site.py
+/site/
+
+# downloaded by start_phone.bat
+/tools/cloudflared*
+
+# too large for Git: sent to the team as unmochon_data_1.zip (python scripts/setup.py --pack)
+/data/
+/layout_analysis/data/

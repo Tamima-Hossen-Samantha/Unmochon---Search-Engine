@@ -1,0 +1,42 @@
+/* Accessibility panel and what it changes on the page (access.js). */
+html.dark { color-scheme: dark; }  /* the PDF viewer has its own dark colours */
+.acc { position: fixed; z-index: 100000; right: 20px; bottom: 20px; font: 15px/1.5 "Noto Sans Bengali", system-ui, sans-serif; color: #202822; text-align: left; }
+.acc.acc-left { right: auto; left: 20px; }  /* the explain panel is on the right */
+.acc.acc-left .acc-open { margin-left: 0; }
+.acc.acc-left .acc-panel { right: auto; left: 0; }
+.acc.acc-top .acc-panel { bottom: auto; top: 60px; }
+.acc .acc-open { touch-action: none; }
+.acc.moving .acc-open { cursor: grabbing; }
+html.dark .acc { color: #f4eee4; }
+html.dark .acc :is(.acc-panel, .acc-size button, .acc-reset) { background: #28231f; border-color: #3d3630; }
+.acc *, .acc *::before { box-sizing: border-box; }
+.acc button { font: inherit; cursor: pointer; }
+.acc button:focus-visible, .acc input:focus-visible { outline: 3px solid #6b1f1f; outline-offset: 2px; }
+.acc .acc-open { display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; margin-left: auto; padding: 0; border: 2px solid #fff; border-radius: 50%; background: #1a4d2e; color: #fff; box-shadow: 0 3px 12px rgba(16, 24, 20, .3); }
+.acc-open svg { width: 28px; height: 28px; }
+.acc .acc-panel { position: absolute; right: 0; bottom: 60px; width: 290px; max-width: calc(100vw - 40px); max-height: calc(100vh - 170px); overflow: auto; padding: 16px 20px; border: 1px solid #dfe2df; border-radius: 16px; background: #fff; box-shadow: 0 8px 30px rgba(16, 24, 20, .25); }
+.acc .acc-panel[hidden] { display: none; }
+.acc-head { display: flex; align-items: center; justify-content: space-between; font-size: 18px; }
+.acc .acc-close { width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: transparent; font-size: 24px; line-height: 1; color: inherit; }
+.acc-size { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 10px 0 8px; }
+.acc-size button, .acc .acc-reset { padding: 6px 11px; border: 1px solid #b9beb9; border-radius: 8px; background: #fff; color: inherit; font-size: 14px; }
+.acc-size button[aria-disabled="true"] { opacity: .45; cursor: default; }
+.acc label { display: flex; align-items: center; gap: 11px; padding: 7px 0; margin: 0; cursor: pointer; font-size: 15.5px; }
+.acc input { flex: none; width: 19px; height: 19px; margin: 0; accent-color: #1a4d2e; }
+.acc .acc-reset { margin-top: 8px; }
+.acc-line { display: none; }
+
+html.dark.acc-calm :is(body, .page, .results-page, .home-page, .top-bar, .cv) { background-color: #28231f !important; }
+body { zoom: var(--acc-page, 1); }
+body:is(.home-page, .results-page), .home-page, .results-page { min-height: calc(100vh / var(--acc-page, 1)); }
+/* large text on a normal screen: as on a narrow one (results.css) */
+html.acc-narrow .res-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; } html.acc-narrow .res-side { position: static; order: -1; max-width: 690px; padding: 12px 18px; } html.acc-narrow .res-side section { display: flex; align-items: center; gap: 16px; } html.acc-narrow .res-side h2 { margin: 0; } html.acc-narrow .res-side section:last-child, html.acc-narrow .res-side:not(:has(.hl-box)) { display: none; }
+html.acc-mono { filter: grayscale(1); }
+html.acc-cursor, html.acc-cursor * { cursor: url("/static/cursor.svg") 5 3, auto !important; }
+html.acc-links body a[href] { outline: 2px solid #b45309 !important; outline-offset: 2px; text-decoration: underline !important; }
+html.acc-titles body :is(h1, h2, h3, .res-title, .tagline) { outline: 2px solid #1d4ed8 !important; outline-offset: 3px; }
+html.acc-guide .acc-line { display: block; position: fixed; z-index: 99998; left: 0; right: 0; top: 40vh; height: 46px; margin-top: -23px; pointer-events: none; border: solid #6b1f1f; border-width: 2px 0; background: rgba(255, 226, 120, .22); }
+html.acc-space body :is(p, li, a, span, blockquote, h2, h3, summary, input) { line-height: 2.15 !important; word-spacing: .18em !important; }
+html.acc-calm { scroll-behavior: auto !important; }
+html.acc-calm *, html.acc-calm *::before, html.acc-calm *::after { animation: none !important; transition: none !important; box-shadow: none !important; }
+html.acc-calm :is(body, .page, .results-page, .home-page, .top-bar, .cv) { background-color: #f7f3e8 !important; background-image: none !important; }

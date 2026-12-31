@@ -1,0 +1,10 @@
+.phone-page { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; padding: 32px 20px; color: var(--ink); text-align: center; }
+html[lang="bn"] .phone-page [lang="en"], html[lang="en"] .phone-page [lang="bn"] { display: none; }
+.phone-page h1 { font-size: 28px; line-height: 1.4; }
+.phone-page p { font-size: 17px; }
+.phone-page img { max-width: 100%; height: auto; margin: 24px 0; background: #fff; border: 1px solid var(--line); }
+.phone-page dl { max-width: 100%; }
+.phone-page dl div { display: flex; flex-wrap: wrap; gap: 0 14px; padding: 5px 0; text-align: left; }
+.phone-page dt { width: 90px; color: var(--ink-3); font-size: 16px; }
+.phone-page dd { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; user-select: all; }
+.phone-page .phone-note { margin-top: 16px; color: var(--ink-3); font-size: 15px; }

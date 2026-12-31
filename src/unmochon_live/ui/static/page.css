@@ -1,0 +1,5 @@
+/* On the copy of an official page: the answer line and the label (the label is inside a shadow root). */
+.unm-answer { background: var(--mark, #ffe88a) !important; color: #1d2421 !important; cursor: pointer; border-radius: 2px; }
+.unm-copy { position: fixed; left: 50%; top: 10px; transform: translateX(-50%); width: max-content; z-index: 99999; max-width: min(420px, calc(100vw - 40px)); padding: 9px 16px; border-radius: 16px;
+  background: #fff; color: #3f4440; box-shadow: 0 6px 24px rgba(16, 24, 20, 0.22); font: 13px/1.6 "Noto Sans Bengali", system-ui, sans-serif; }
+.unm-copy a { color: #1a4d2e; font-weight: 600; }
